@@ -1,0 +1,3 @@
+This is my first Python text file
+Python is interesting
+Am learning alot from this course
